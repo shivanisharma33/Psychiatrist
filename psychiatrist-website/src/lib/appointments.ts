@@ -72,7 +72,7 @@ const labels: Record<string, Record<string, string>> = {
     notsure: "Not sure yet",
     private: "Prefer to discuss with the doctor",
   },
-  preference: { visit: "Visit Ashok Hospital", team: "Speak with the appointment team" },
+  preference: { visit: "Visit Ashok Hospital", online: "Online Consultation", team: "Speak with the appointment team" },
   preferredTime: { morning: "Morning", afternoon: "Afternoon", evening: "Evening", flexible: "Flexible timing" },
 };
 const label = (group: string, v: string | null) => (v ? (labels[group]?.[v] ?? v) : "—");

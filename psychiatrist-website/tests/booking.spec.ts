@@ -72,7 +72,7 @@ test.describe("booking flow", () => {
     await expect(flow.getByText("Step 2 of 8")).toBeVisible();
   });
 
-  test("online consultation is disabled; area step can be skipped", async ({ page }) => {
+  test("online consultation is enabled; area step can be skipped", async ({ page }) => {
     const flow = await openFlow(page);
     await flow.getByRole("button", { name: "Get Started" }).click();
     await flow.getByRole("radio", { name: /Myself/ }).click();
@@ -81,7 +81,7 @@ test.describe("booking flow", () => {
     await cont(flow);
     await flow.getByRole("button", { name: "Skip this question" }).click();
     await expect(flow.getByText("Step 4 of 8")).toBeVisible();
-    await expect(flow.getByRole("radio", { name: /Online Consultation/ })).toBeDisabled();
+    await expect(flow.getByRole("radio", { name: /Online Consultation/ })).toBeEnabled();
   });
 
   test("date picker disables past dates", async ({ page }) => {

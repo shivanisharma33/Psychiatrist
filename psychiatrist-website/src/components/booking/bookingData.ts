@@ -7,7 +7,7 @@ import { siteConfig } from "@/config/site";
 export type BookingFor = "myself" | "family" | "someone";
 export type ConsultationType = "first" | "followup" | "unsure";
 export type Area = "mental" | "emotional" | "womens" | "notsure" | "private";
-export type Preference = "visit" | "team";
+export type Preference = "visit" | "online" | "team";
 export type PreferredTime = "morning" | "afternoon" | "evening" | "flexible";
 
 export interface BookingAnswers {
@@ -180,8 +180,7 @@ export const preferenceQ = {
       value: "online" as Preference,
       icon: "video",
       title: "Online Consultation",
-      description: "Not available yet — shown only once verified by the hospital.",
-      disabled: true,
+      description: "Secure video or phone consultation from your home.",
     },
     {
       value: "team",
@@ -262,7 +261,7 @@ export const labelOf = {
     string
   >,
   area: Object.fromEntries(areaQ.options.map((o) => [o.value, o.title])) as Record<string, string>,
-  preference: { visit: "Visit Ashok Hospital", team: "Speak With the Appointment Team" } as Record<string, string>,
+  preference: { visit: "Visit Ashok Hospital", online: "Online Consultation", team: "Speak With the Appointment Team" } as Record<string, string>,
   preferredTime: Object.fromEntries(timeQ.options.map((o) => [o.value, o.title])) as Record<string, string>,
 };
 

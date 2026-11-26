@@ -83,7 +83,7 @@ export const appointmentSchema = z.object({
   consultationType: z.enum(["first", "followup", "unsure"]).optional(),
   area: z.enum(["mental", "emotional", "womens", "notsure", "private"]).optional(),
   topics: z.array(z.enum(BOOKING_TOPICS)).max(BOOKING_TOPICS.length).optional(),
-  preference: z.enum(["visit", "team"]).optional(),
+  preference: z.enum(["visit", "online", "team"]).optional(),
   preferredTime: z.enum(["morning", "afternoon", "evening", "flexible"]).optional(),
   /** Honeypot — must stay empty. */
   company: z.string().max(0).optional().or(z.literal("")),
