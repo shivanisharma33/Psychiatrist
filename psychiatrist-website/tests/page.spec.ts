@@ -46,6 +46,13 @@ test.describe("landing page", () => {
     expect(problems.filter((p) => /hydrat|did not match|pageerror|HTTP/i.test(p) || p.startsWith("error"))).toEqual([]);
   });
 
+
+
+
+
+
+  
+
   test("SEO metadata, structured data, robots and sitemap", async ({ page, request }) => {
     await page.goto("/");
     await expect(page).toHaveTitle(/Psychiatrist in Garhshankar/);
