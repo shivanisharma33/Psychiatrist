@@ -6,11 +6,12 @@ interface DialogProps {
   open: boolean;
   onClose: () => void;
   title: string;
+  subtitle?: ReactNode;
   children: ReactNode;
 }
 
 /** Accessible modal built on the native <dialog> element (focus trap + Esc). */
-export function Dialog({ open, onClose, title, children }: DialogProps) {
+export function Dialog({ open, onClose, title, subtitle, children }: DialogProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
@@ -34,13 +35,16 @@ export function Dialog({ open, onClose, title, children }: DialogProps) {
       onClick={(e) => {
         if (e.target === ref.current) onClose();
       }}
-      className="m-auto w-[calc(100%-40px)] max-w-[560px] rounded-card-lg border border-line bg-surface p-0 text-ink shadow-[var(--shadow-floating)] backdrop:bg-ink/40"
+      className="m-auto w-[calc(100%-32px)] max-w-[620px] rounded-card-lg border border-line bg-surface p-0 text-ink shadow-[var(--shadow-floating)] backdrop:bg-ink/40"
     >
-      <div className="flex flex-col gap-4 p-6 md:p-8">
+      <div className="flex flex-col gap-5 p-6 md:p-8">
         <div className="flex items-start justify-between gap-4">
-          <h2 id={titleId} className="t-h3-mobile md:t-h3">
-            {title}
-          </h2>
+          <div className="flex flex-col gap-1">
+            <h2 id={titleId} className="t-h3-mobile md:t-h3 font-semibold text-ink">
+              {title}
+            </h2>
+            {subtitle && <div className="text-secondary t-small flex items-center gap-1.5">{subtitle}</div>}
+          </div>
           <button
             type="button"
             onClick={onClose}

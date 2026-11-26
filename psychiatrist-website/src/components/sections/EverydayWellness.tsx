@@ -3,11 +3,9 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { wellnessExercises } from "@/data/content";
-import { showPendingContent } from "@/config/site";
 import { Button } from "@/components/ui/Button";
 import { Dialog } from "@/components/ui/Dialog";
 import { Icon } from "@/components/ui/Icon";
-import { PendingTag } from "@/components/ui/PendingTag";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cn } from "@/lib/cn";
 import { ExerciseGuide } from "@/components/wellness/ExerciseGuide";
@@ -98,30 +96,29 @@ export function EverydayWellness() {
                   size="md"
                   leadingIcon="/icons/icon-play.svg"
                   aria-haspopup="dialog"
-                  aria-label={`Start exercise: ${ex.title}`}
                   onClick={() => setActive(ex)}
+                  className="mt-auto w-full justify-center"
                 >
-                  Start exercise
+                  Try Exercise
                 </Button>
-                <PendingTag label="Clinical review pending" />
               </li>
             ))}
           </ul>
 
-          <div className="flex items-center gap-1.5 md:hidden" role="group" aria-label="Choose exercise">
+          {/* Carousel dots (mobile only) */}
+          <div className="flex items-center justify-center gap-2 md:hidden" aria-hidden="true">
             {wellnessExercises.map((ex, i) => (
               <button
                 key={ex.id}
                 type="button"
-                aria-label={`Show ${ex.title}`}
-                aria-current={page === i ? "true" : undefined}
                 onClick={() => goTo(i)}
-                className="flex h-6 min-w-6 items-center justify-center"
+                aria-label={`Go to slide ${i + 1}`}
+                className="flex size-6 items-center justify-center"
               >
                 <span
                   className={cn(
-                    "block h-2 rounded-full transition-all duration-150",
-                    page === i ? "w-6 bg-brand" : "w-2 bg-line",
+                    "block h-2 rounded-full transition-all duration-200",
+                    i === page ? "w-6 bg-brand" : "w-2 bg-line hover:bg-input",
                   )}
                 />
               </button>
@@ -143,19 +140,20 @@ export function EverydayWellness() {
         </div>
       </div>
 
-      <Dialog open={active !== null} onClose={() => setActive(null)} title={active?.title ?? ""}>
-        <p className="flex items-center gap-1.5 t-small-strong text-secondary">
-          <Icon src="/icons/icon-clock-16.svg" size={16} />
-          {active?.duration}
-        </p>
-        <p className="t-body text-secondary">{active?.body} You can stop at any time.</p>
-        {active && <ExerciseGuide key={active.id} id={active.id} />}
-        {showPendingContent && <PendingTag label="Clinical review pending" />}
-        <p className="flex items-start gap-2 t-small text-secondary">
-          <Icon src="/icons/icon-info-16.svg" size={16} className="mt-0.5" />A general wellness resource — not a
-          replacement for professional assessment or treatment. If you are in immediate danger, contact local emergency
-          services.
-        </p>
+      <Dialog
+        open={active !== null}
+        onClose={() => setActive(null)}
+        title={active?.title ?? ""}
+        subtitle={
+          active ? (
+            <span className="flex items-center gap-1.5 font-medium text-secondary">
+              <Icon src="/icons/icon-clock-16.svg" size={16} />
+              <span>{active.duration}</span>
+            </span>
+          ) : null
+        }
+      >
+        {active && <ExerciseGuide key={active.id} id={active.id} onClose={() => setActive(null)} />}
       </Dialog>
     </section>
   );
