@@ -48,11 +48,6 @@ test.describe("landing page", () => {
 
 
 
-
-
-
-  
-
   test("SEO metadata, structured data, robots and sitemap", async ({ page, request }) => {
     await page.goto("/");
     await expect(page).toHaveTitle(/Psychiatrist in Garhshankar/);
@@ -63,6 +58,10 @@ test.describe("landing page", () => {
     const types = ld["@graph"].map((n: { "@type": string | string[] }) => n["@type"]).flat();
     expect(types).toEqual(expect.arrayContaining(["Hospital", "MedicalClinic", "Physician"]));
     expect(JSON.stringify(ld)).not.toMatch(/aggregateRating|review|hasCredential|openingHours/);
+
+
+
+    
 
     const robots = await request.get("/robots.txt");
     expect(robots.ok()).toBeTruthy();
