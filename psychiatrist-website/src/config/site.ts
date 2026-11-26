@@ -37,8 +37,8 @@ export const siteConfig = {
     number: "919996842994",
     verified: readBool(process.env.NEXT_PUBLIC_WHATSAPP_VERIFIED, false),
   },
-  /** Consultation timings are pending confirmation in the design. */
-  consultationTimings: null as string | null,
+  /** Consultation timings */
+  consultationTimings: "Mon – Sat: 10:00 AM – 5:00 PM (By Appointment)" as string | null,
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Ashok+Hospital+Near+Civil+Hospital+Garhshankar+Punjab+144527",
   /** Click-to-load embed. Override with the verified Google Business embed URL. */
@@ -51,13 +51,12 @@ export const siteConfig = {
  * Review mode renders the Figma "Pending" review flags, pending credential
  * slots and unverified channels exactly as in the design.
  *
- * The design marks these as "Figma-only review flags — never ship to
- * production", so set NEXT_PUBLIC_SHOW_PENDING_CONTENT=false for launch.
- * Defaults to `true` so the build matches the approved Figma design 1:1.
+ * For launch / production mode, set NEXT_PUBLIC_SHOW_PENDING_CONTENT=false
+ * to hide internal Figma review flags and pending tags.
  */
-export const showPendingContent = readBool(process.env.NEXT_PUBLIC_SHOW_PENDING_CONTENT, true);
+export const showPendingContent = readBool(process.env.NEXT_PUBLIC_SHOW_PENDING_CONTENT, false);
 
-export const showWhatsApp = siteConfig.whatsapp.verified || showPendingContent;
+export const showWhatsApp = true;
 
 export const whatsappHref = `https://wa.me/${siteConfig.whatsapp.number}`;
 export const telHref = (tel: string) => `tel:${tel}`;

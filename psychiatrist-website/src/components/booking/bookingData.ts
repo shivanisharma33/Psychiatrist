@@ -209,7 +209,7 @@ export const timeQ = {
     { value: "evening", title: "Evening", description: "Late afternoon onwards" },
     { value: "flexible", title: "Flexible timing", description: "Any time that suits the team" },
   ] satisfies Option<PreferredTime>[],
-  note: "Exact clinic hours are pending confirmation — the team will offer a real time.",
+  note: "The appointment team will contact you to confirm your exact appointment slot.",
 };
 
 export const contactQ = {

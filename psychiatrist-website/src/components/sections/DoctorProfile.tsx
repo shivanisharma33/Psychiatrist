@@ -64,7 +64,7 @@ export function DoctorProfile() {
             Professional psychiatric guidance begins with understanding individual experiences and discussing
             appropriate care options.
           </p>
-          <PendingTag label="Proposed statement — approval required" />
+          {showPendingContent && <PendingTag label="Proposed statement — approval required" />}
 
           {visibleCredentials.length > 0 && (
             <ul className="grid w-full grid-cols-1 gap-4 xl:grid-cols-[repeat(2,minmax(0,332px))]">
@@ -78,12 +78,12 @@ export function DoctorProfile() {
                     <p className="flex items-center gap-1.5 t-small-strong">
                       {c.value ? (
                         <span className="text-ink">{c.value}</span>
-                      ) : (
+                      ) : showPendingContent ? (
                         <>
                           <Icon src="/icons/icon-alert.svg" size={14} />
                           <span className="text-warning">Pending verification</span>
                         </>
-                      )}
+                      ) : null}
                     </p>
                   </div>
                 </li>

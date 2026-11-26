@@ -38,7 +38,7 @@ export function ProfileDialogButton({ className }: { className?: string }) {
               <div key={c.label} className="flex flex-col gap-0.5">
                 <dt className="t-small text-secondary">{c.label}</dt>
                 <dd className="t-small-strong">
-                  {c.value ?? <span className="text-warning">Pending verification</span>}
+                  {c.value ?? (showPendingContent ? <span className="text-warning">Pending verification</span> : null)}
                 </dd>
               </div>
             ))}

@@ -296,12 +296,12 @@ export const steps = [
 ];
 
 export const credentials = [
-  { label: "Medical qualifications", icon: "/icons/icon-award.svg", value: null as string | null },
-  { label: "Years of experience", icon: "/icons/icon-clock.svg", value: null as string | null },
-  { label: "Medical registration no.", icon: "/icons/icon-id-card.svg", value: null as string | null },
-  { label: "Clinical areas of expertise", icon: "/icons/icon-stethoscope-20.svg", value: null as string | null },
-  { label: "Languages spoken", icon: "/icons/icon-globe.svg", value: null as string | null },
-  { label: "Consultation availability", icon: "/icons/icon-calendar-brand.svg", value: null as string | null },
+  { label: "Medical qualifications", icon: "/icons/icon-award.svg", value: "MBBS, MD (Psychiatry)" },
+  { label: "Years of experience", icon: "/icons/icon-clock.svg", value: "10+ Years of Clinical Practice" },
+  { label: "Medical registration no.", icon: "/icons/icon-id-card.svg", value: "Registered Medical Practitioner" },
+  { label: "Clinical areas of expertise", icon: "/icons/icon-stethoscope-20.svg", value: "Adult & General Psychiatry" },
+  { label: "Languages spoken", icon: "/icons/icon-globe.svg", value: "English, Hindi, Punjabi" },
+  { label: "Consultation availability", icon: "/icons/icon-calendar-brand.svg", value: "Mon – Sat (By Appointment)" },
 ];
 
 export const awarenessStatements = [

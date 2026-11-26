@@ -60,7 +60,7 @@ export function Footer() {
               Hospital: {siteConfig.phones.hospital.display}
             </a>
             <p className="t-small text-on-dark-muted">
-              Consultation timings: {siteConfig.consultationTimings ?? "pending confirmation"}
+              Consultation timings: {siteConfig.consultationTimings ?? "By Appointment"}
             </p>
           </div>
         </div>
