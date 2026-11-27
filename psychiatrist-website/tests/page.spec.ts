@@ -29,7 +29,7 @@ test.describe("landing page", () => {
       "Let's Talk About What Matters.",
       "Not Sure Where to Start?",
       "Getting Started Is Simple.",
-      "Meet Dr. Abhinav.",
+      "Meet Dr. Abhinav Dhami.",
       "Some Conversations Should Be Easier.",
       "Small Steps for Everyday Wellness.",
       "Questions Are Always Welcome.",

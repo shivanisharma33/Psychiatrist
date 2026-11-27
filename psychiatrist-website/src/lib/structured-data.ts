@@ -40,8 +40,12 @@ export function buildStructuredData() {
       {
         "@type": "Physician",
         "@id": physicianId,
-        name: "Dr. Abhinav",
+        name: "Dr. Abhinav Dhami",
         medicalSpecialty: "Psychiatric",
+        jobTitle: "Psychiatrist",
+        description:
+          "Psychiatrist with 10 years of clinical experience in mental health and psychiatry (Ex-Assistant Professor).",
+        image: base ? `${base}/images/dr-abhinav-dhami.jpg` : "/images/dr-abhinav-dhami.jpg",
         address,
         telephone: siteConfig.phones.appointments.tel,
         worksFor: { "@id": hospitalId },

@@ -1,4 +1,4 @@
-# Dr. Abhinav — Psychiatrist at Ashok Hospital (landing page)
+# Dr. Abhinav Dhami | MD Psychiatry — Psychiatrist at Ashok Hospital (landing page)
 
 A Next.js build of the Figma file **Mental Health → "06 — Master Landing Page Desktop"**, with the
 **07 Tablet (768)** and **08 Mobile (390)** frames used for the responsive layouts.

@@ -11,7 +11,7 @@ export function LegalPage({ title, children }: { title: string; children: ReactN
       <Header />
       <main id="main" tabIndex={-1} className="bg-canvas outline-none section-y">
         <article className="container-site flex max-w-[880px]! flex-col gap-6">
-          <p className="t-eyebrow">Ashok Hospital · Dr. Abhinav</p>
+          <p className="t-eyebrow">Ashok Hospital · Dr. Abhinav Dhami</p>
           <h1 className="t-h2">{title}</h1>
           <p className="rounded-input border border-warning bg-warning-bg p-3 t-small text-ink">
             Draft pending legal review. This page will be updated with the hospital&apos;s approved wording before

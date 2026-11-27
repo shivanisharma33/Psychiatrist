@@ -77,7 +77,7 @@ export const reassurance = {
 
 export const welcome = {
   question: "Let's Find the Right Care for You.",
-  helper: "A few simple steps to help you request a consultation with Dr. Abhinav.",
+  helper: "A few simple steps to help you request a consultation with Dr. Abhinav Dhami.",
   facts: [
     { icon: "clock", text: "Takes about 2 minutes" },
     { icon: "user", text: "No account or login needed" },
@@ -113,7 +113,7 @@ export const bookingForQ = {
 };
 
 export const consultationTypeQ = {
-  question: "Is this your first consultation with Dr. Abhinav?",
+  question: "Is this your first consultation with Dr. Abhinav Dhami?",
   helper: "No patient account needed.",
   options: [
     { value: "first", title: "Yes, this is my first consultation." },

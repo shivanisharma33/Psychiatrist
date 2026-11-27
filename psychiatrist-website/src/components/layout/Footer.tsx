@@ -14,7 +14,7 @@ export function Footer() {
         <div className="flex flex-col gap-10 md:flex-row md:flex-wrap md:gap-12 xl:flex-nowrap">
           <div className="flex flex-col gap-4 md:w-full xl:w-[360px] xl:min-w-0">
             <Wordmark onDark />
-            <p className="t-body-strong text-white">Dr. Abhinav</p>
+            <p className="t-body-strong text-white">Dr. Abhinav Dhami | MD Psychiatry</p>
             <p className="t-small text-on-dark-muted">
               Psychiatrist at Ashok Hospital, Garhshankar. A comfortable space to talk about health and connect with
               appropriate professional care.

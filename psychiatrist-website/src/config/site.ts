@@ -12,11 +12,11 @@ function readBool(value: string | undefined, fallback: boolean): boolean {
 }
 
 export const siteConfig = {
-  name: "Dr. Abhinav — Psychiatrist at Ashok Hospital",
-  shortName: "Dr. Abhinav",
+  name: "Dr. Abhinav Dhami — Psychiatrist at Ashok Hospital",
+  shortName: "Dr. Abhinav Dhami",
   hospital: "Ashok Hospital",
   description:
-    "From everyday stress to complex mental health concerns, find professional care in a space where you can speak openly. Book a consultation with Dr. Abhinav, Psychiatrist at Ashok Hospital, Garhshankar, Punjab.",
+    "From everyday stress to complex mental health concerns, find professional care in a space where you can speak openly. Book a consultation with Dr. Abhinav Dhami, MD Psychiatry at Ashok Hospital, Garhshankar, Punjab.",
   /** Canonical production URL. Leave unset until the domain is confirmed. */
   url: process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || null,
   locale: "en_IN",

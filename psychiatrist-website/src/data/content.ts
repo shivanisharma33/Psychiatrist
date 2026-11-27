@@ -290,16 +290,34 @@ export const steps = [
   {
     step: "Step 03",
     title: "Connect With Your Psychiatrist",
-    body: "Our appointment team will confirm the details so you can speak with Dr. Abhinav.",
+    body: "Our appointment team will confirm the details so you can speak with Dr. Abhinav Dhami.",
     illustration: "/illustrations/step3.svg",
   },
 ];
 
+export const doctorBio = {
+  name: "Dr. Abhinav Dhami",
+  degrees: "MD Psychiatry",
+  fullTitle: "Dr. Abhinav Dhami | MD Psychiatry",
+  role: "Psychiatrist",
+  hospital: "Ashok Hospital, Garhshankar",
+  experience: "10 Years of Clinical Experience",
+  formerRole: "Ex-Assistant Professor",
+  photo: "/images/dr-abhinav-dhami.jpg",
+  summary:
+    "Dr. Abhinav Dhami is a psychiatrist with 10 years of clinical experience in mental health and psychiatry. Having previously served as an Assistant Professor, he brings clinical experience and a commitment to evidence-based psychiatric care.",
+  paragraphs: [
+    "Dr. Abhinav Dhami is a psychiatrist with 10 years of clinical experience in mental health and psychiatry. Having previously served as an Assistant Professor, he brings clinical experience and a commitment to evidence-based psychiatric care.",
+    "His approach combines evidence-based treatment, compassionate care and a deeper understanding of the complexities of the human mind. Beyond the treatment of psychiatric disorders, he is also interested in cognitive optimization, emotional resilience and enhancing overall psychological performance.",
+    "Dr. Dhami believes in helping individuals not only overcome mental health challenges, but also develop greater clarity, emotional balance, resilience and the mental capacity to navigate life more effectively. His approach emphasizes personalized care, scientific evidence and a judgement-free environment where patients feel heard and understood.",
+  ],
+};
+
 export const credentials = [
-  { label: "Medical qualifications", icon: "/icons/icon-award.svg", value: "MBBS, MD (Psychiatry)" },
-  { label: "Years of experience", icon: "/icons/icon-clock.svg", value: "10+ Years of Clinical Practice" },
+  { label: "Medical qualifications", icon: "/icons/icon-award.svg", value: "MD (Psychiatry), MBBS" },
+  { label: "Clinical experience", icon: "/icons/icon-clock.svg", value: "10 Years of Clinical Practice (Ex-Assistant Professor)" },
   { label: "Medical registration no.", icon: "/icons/icon-id-card.svg", value: "Registered Medical Practitioner" },
-  { label: "Clinical areas of expertise", icon: "/icons/icon-stethoscope-20.svg", value: "Adult & General Psychiatry" },
+  { label: "Clinical focus areas", icon: "/icons/icon-stethoscope-20.svg", value: "General Psychiatry, Cognitive Optimization & Resilience" },
   { label: "Languages spoken", icon: "/icons/icon-globe.svg", value: "English, Hindi, Punjabi" },
   { label: "Consultation availability", icon: "/icons/icon-calendar-brand.svg", value: "Mon – Sat (By Appointment)" },
 ];

@@ -72,13 +72,19 @@ export function Hero() {
           </ul>
 
           {/* Doctor identity */}
-          <div className="flex w-full items-center gap-3 rounded-card-sm border border-line bg-surface p-3 md:w-auto md:gap-3.5 md:rounded-full md:py-3 md:pr-5 md:pl-3">
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-mental md:size-11">
-              <Icon src="/icons/stethoscope-brand-20.svg" size={20} className="size-[18px] md:size-5" />
-            </span>
+          <div className="flex w-full items-center gap-3 rounded-card-sm border border-line bg-surface p-3 md:w-auto md:gap-3.5 md:rounded-full md:py-2 md:pr-5 md:pl-2.5">
+            <div className="relative size-12 shrink-0 overflow-hidden rounded-full border border-line">
+              <Image
+                src="/images/dr-abhinav-dhami.jpg"
+                alt="Dr. Abhinav Dhami, MD Psychiatry"
+                fill
+                sizes="48px"
+                className="object-cover object-top"
+              />
+            </div>
             <span className="flex min-w-0 flex-1 flex-col">
-              <span className="t-body-strong text-ink">Dr. Abhinav</span>
-              <span className="t-small text-secondary">Psychiatrist at Ashok Hospital, Garhshankar, Punjab.</span>
+              <span className="t-body-strong text-ink">Dr. Abhinav Dhami | MD Psychiatry</span>
+              <span className="t-small text-secondary">Psychiatrist at Ashok Hospital, Garhshankar, Punjab</span>
             </span>
           </div>
         </div>

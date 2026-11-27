@@ -23,7 +23,7 @@ export function GuidedCare() {
             id="guided-heading"
             eyebrow="Guided booking"
             heading="Not Sure Where to Start?"
-            body="Answer a few simple questions and we'll help you request the right consultation with Dr. Abhinav."
+            body="Answer a few simple questions and we'll help you request the right consultation with Dr. Abhinav Dhami."
           />
           <ul className="flex w-full flex-col gap-6 md:gap-3">
             {facts.map((f) => (

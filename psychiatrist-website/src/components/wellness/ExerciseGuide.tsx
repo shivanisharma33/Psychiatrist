@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { cn } from "@/lib/cn";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -51,17 +51,19 @@ const PACES: Record<BreathingPace, PaceConfig> = {
 };
 
 function BreathingExercise({ onClose }: { onClose?: () => void }) {
+  void onClose;
   const [pace, setPace] = useState<BreathingPace>("comfortable");
   const [status, setStatus] = useState<"ready" | "inhale" | "exhale" | "paused">("ready");
   const [countdown, setCountdown] = useState<number>(PACES.comfortable.inhale);
-  const [cycle, setCycle] = useState(0);
-  const [reducedMotion, setReducedMotion] = useState(false);
+  const [, setCycle] = useState(0);
+  const [reducedMotion, setReducedMotion] = useState(() =>
+    typeof window !== "undefined" ? window.matchMedia("(prefers-reduced-motion: reduce)").matches : false,
+  );
 
   // Check system prefers-reduced-motion
   useEffect(() => {
     if (typeof window === "undefined") return;
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
-    setReducedMotion(media.matches);
     const handler = (e: MediaQueryListEvent) => setReducedMotion(e.matches);
     media.addEventListener("change", handler);
     return () => media.removeEventListener("change", handler);
@@ -383,7 +385,7 @@ function GroundingExercise({ onClose }: { onClose?: () => void }) {
       {/* Top advisory box */}
       <div className="flex items-start gap-2.5 rounded-xl bg-indigo-subtle/80 p-3.5 text-secondary t-small border border-indigo-100">
         <Icon src="/icons/icon-info-16.svg" size={16} className="mt-0.5 shrink-0 text-brand" />
-        <p>Go at your own pace. Skip any step that doesn't feel right.</p>
+        <p>Go at your own pace. Skip any step that doesn&apos;t feel right.</p>
       </div>
 
       {complete ? (

@@ -19,19 +19,22 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const title = "Psychiatrist in Garhshankar | Dr. Abhinav, Ashok Hospital";
+const title = "Psychiatrist in Garhshankar | Dr. Abhinav Dhami, Ashok Hospital";
 const description = siteConfig.description;
 
 export const metadata: Metadata = {
   ...(siteConfig.url ? { metadataBase: new URL(siteConfig.url) } : {}),
-  title: { default: title, template: "%s | Dr. Abhinav, Ashok Hospital" },
+  title: { default: title, template: "%s | Dr. Abhinav Dhami, Ashok Hospital" },
   description,
   applicationName: siteConfig.shortName,
   keywords: [
+    "Dr. Abhinav Dhami",
+    "Dr. Abhinav Dhami psychiatrist",
     "psychiatrist Garhshankar",
     "psychiatrist Punjab",
     "mental health consultation",
     "Ashok Hospital Garhshankar",
+    "MD Psychiatry Punjab",
     "Dr. Abhinav psychiatrist",
   ],
   ...(siteConfig.url ? { alternates: { canonical: "/" } } : {}),
